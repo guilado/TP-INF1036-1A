@@ -1,0 +1,19 @@
+﻿cve_id;cvss;produit;cvss_version;source_score
+CVE-2025-21559;5.5;MySQL;3.1;Oracle
+CVE-2024-4310;5.4;HubBank;3.1;NVD
+CVE-2023-48710;9.8;iTop;3.1;NVD
+CVE-2024-3736;7.5;nginxWebUI;3.1;NVD
+CVE-2024-3665;5.4;Rank Math SEO (WordPress);3.1;NVD
+CVE-2024-3783;6.5;WBSAirback;3.1;NVD
+CVE-2024-28241;7.8;GLPI Agent;3.1;NVD
+CVE-2024-31215;4.3;Mobile Security Framework (MobSF);3.1;NVD
+CVE-2024-1327;5.4;Jeg Elementor Kit (WordPress);3.1;NVD
+CVE-2024-27912;7.5;Imprimantes Lenovo;3.1;NVD
+CVE-2024-4159;5.3;Brocade SANnav;3.1;NVD
+CVE-2025-0994;8.8;Trimble Cityworks;3.1;NVD
+CVE-2025-21259;5.3;Microsoft Outlook;3.1;NVD
+CVE-2023-4091;6.5;Samba;3.1;NVD
+CVE-2024-2400;8.8;Google Chrome;3.1;NVD
+CVE-2024-21733;5.3;Apache Tomcat;3.1;NVD
+CVE-2024-23897;9.8;Jenkins;3.1;NVD
+CVE-2024-43646;7.8;Microsoft Windows;3.1;NVD

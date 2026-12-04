@@ -1,0 +1,13 @@
+﻿asset_id ;nom;type;confidentialite ;intigrite;disponibilite;Poids C;Poids I;Poids D;criticite;exposition ;cout horaire;duree heure;perte_simulee
+A01;Base de données clients;base de données;5;5;5;9;7;4;10;2;300;24;7200
+A02;Plateforme de facturation;service interne;4;4;4;6;9;8;8;2;300;16;4800
+A03;Système de gestion des commandes en ligne;application publique;4;4;5;6;9;8;9;5;500;12;6000
+A04;Outil de gestion des fournisseurs;application publique;3;3;2;3;5;8;4;4;100;16;1600
+A05;Serveur de sauvegarde secondaire;service interne;4;4;3;3;5;8;7;1;100;16;1600
+A06;Plateforme de gestion des incidents informatiques;service interne;2;2;3;3;5;8;4;2;100;8;800
+A07;Serveur de fichiers;service interne;4;2;2;9;7;4;5;3;100;8;800
+A08;Serveur de formation des employés;application publique;1;2;2;3;5;8;3;4;20;12;240
+A09;Serveur d’impression;service interne;2;1;1;3;5;8;1;2;20;10;200
+A10;Serveur de test;service interne;2;1;1;3;5;8;1;1;20;6;120
+A11;Poste admin RH;poste administratif;4;1;1;9;7;4;4;2;50;6;300
+A12;Poste comptabilité;poste administratif;3;3;3;6;9;8;6;3;50;6;300
