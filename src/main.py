@@ -964,4 +964,3 @@ resume_30 = (
 print("\n========== MOYENNES ET ÉCARTS-TYPES ==========")
 print(resume_30.to_string())
 
-jhvcxfzsrzxytugb
